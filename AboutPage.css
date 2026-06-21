@@ -1,0 +1,80 @@
+/* Wrapper for the full page */
+.about-wrapper {
+  background: linear-gradient(to bottom, #021a34, #03203f);
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main section box */
+.about-box {
+  background-color: #031c34;
+  border-left: 5px solid #ffd700;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.03);
+  margin-bottom: 30px;
+  transition: transform 0.3s ease;
+}
+
+.about-box:hover {
+  transform: translateY(-5px);
+}
+
+/* Main heading */
+.headline {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #FFD700;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
+  margin-bottom: 40px;
+  text-align: center;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Content inside about section */
+.about-content {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* Team section */
+.team-section {
+  background-color: #021a34;
+  border-radius: 10px;
+  border-left: 5px solid #ffd700;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.03);
+  padding: 25px;
+  margin-top: 40px;
+}
+
+/* Team heading */
+.team-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #FFD700;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Each team member */
+.team-member {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  padding-left: 10px;
+}
+
+/* Optional icon style (e.g. from Lucide or FontAwesome) */
+.team-member svg {
+  color: #FFD700;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

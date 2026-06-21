@@ -1,0 +1,201 @@
+/* General */
+body, html {
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+  /*background-color: #001f3f;*/
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(to right, #003366, #001F3F);
+  padding: 80px 20px 60px;
+  text-align: center;
+}
+.hero-section h1 {
+  color: #ffffff;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.hero-section p {
+  color: #cce6ff;
+  font-size: 1.2rem;
+}
+
+/* Features Section */
+.features-section {
+  background: linear-gradient(to right, #336699, #4d88cc);
+  color: #fff;
+  padding: 60px 20px;
+}
+.features-section h2 {
+  color: white;
+  margin-bottom: 40px;
+  font-size: 2.2rem;
+}
+
+/* Stats Section */
+.stats-section {
+  background: linear-gradient(to right, #66a3ff, #cce6ff);
+  color: #001f3f;
+  padding: 60px 20px;
+}
+.stats-section h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+/* Feature & Stats Boxes */
+.feature-box, .stats-box {
+  transition: transform 0.3s ease, background 0.3s ease;
+  border-radius: 12px;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  color: #000;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  animation: fadeInUp 0.6s ease-in-out;
+  margin-bottom: 30px;
+}
+.feature-box:hover, .stats-box:hover {
+  transform: translateY(-8px);
+  background-color: #f5f5f5;
+}
+
+/* Buttons */
+.grow-on-hover {
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+.grow-on-hover:hover {
+  transform: scale(1.08);
+  background-color: #ffcc00 !important;
+  color: #000 !important;
+  box-shadow: 0 0 12px rgba(255, 204, 0, 0.6);
+}
+
+/* Modal (login option popup) */
+.modal-backdrop-custom {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1050;
+  animation: fadeIn 0.3s ease-in-out;
+}
+.login-popup {
+  background: linear-gradient(to bottom right, #007bff, #3399ff);
+  color: #fff;
+  width: 90%;
+  max-width: 400px;
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  animation: slideUp 0.4s ease-out;
+  transition: all 0.3s ease;
+}
+.login-popup:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+.login-popup .btn {
+  background-color: #ffffff;
+  color: #007bff;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.login-popup .btn:hover {
+  background-color: #e6f0ff;
+  color: #0056b3;
+}
+
+/* Video Modal */
+.video-modal {
+  background: linear-gradient(to bottom right, #001f3f, #003366);
+  width: 90%;
+  max-width: 900px;
+  border-radius: 15px;
+  overflow: hidden;
+  animation: slideUp 0.4s ease-out;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+}
+
+.video-modal-header {
+  background: linear-gradient(to right, #003366, #004d99);
+  padding: 20px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #ffd700;
+}
+
+.video-modal-header h4 {
+  color: #ffffff;
+  margin: 0;
+  font-weight: 600;
+}
+
+.video-modal-body {
+  padding: 0;
+  background: #000;
+}
+
+.video-modal video {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Responsive video modal */
+@media (max-width: 768px) {
+  .video-modal {
+    width: 95%;
+    max-width: 100%;
+  }
+  
+  .video-modal-header {
+    padding: 15px 20px;
+  }
+  
+  .video-modal-header h4 {
+    font-size: 1.1rem;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+  .hero-section p {
+    font-size: 1rem;
+  }
+  .features-section h2,
+  .stats-section h2 {
+    font-size: 1.5rem;
+  }
+  .login-popup {
+    padding: 1rem;
+  }
+}

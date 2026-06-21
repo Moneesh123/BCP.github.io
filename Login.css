@@ -1,0 +1,131 @@
+.login-container {
+  background: linear-gradient(to bottom right, #021a34, #03203f);
+  height: 100vh;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  background-color: #031c34;
+  border-left: 5px solid #ffd700;
+  border-radius: 12px;
+  animation: fadeIn 1s ease;
+  color: white;
+  box-shadow: none; /* No glow */
+}
+
+.login-title {
+  color: white;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-shadow: none; /* Remove glow */
+}
+
+.input-dark {
+  background-color: #0e2a47;
+  color: white;
+  border: 1px solid #444;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  box-shadow: none; /* No input glow */
+}
+
+.input-dark::placeholder {
+  color: #ccc;
+}
+
+.input-dark:focus {
+  border-color: #ffd700;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(255, 215, 0, 0.3); /* subtle border, no glow */
+}
+
+.login-btn {
+  background-color: #ffd700;
+  color: #031c34;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  border: none;
+  box-shadow: none; /* No glow */
+}
+
+.login-btn:hover {
+  background-color: #e6c200;
+  transform: scale(1.05);
+}
+
+.signup-link {
+  color: #ffd700;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+  text-shadow: none; /* No glow */
+}
+
+.signup-link:hover {
+  color: #fffacd;
+  transform: scale(1.05);
+}
+
+.animate-icon {
+  animation: bounce 1.5s infinite;
+  color: white;
+  text-shadow: none; /* No glow */
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.form-label {
+  color: white;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-shadow: none; /* Remove glow */
+}
+
+/* Captcha styling with strike-through effect */
+.captcha-box {
+  background: linear-gradient(45deg, #0d6efd, #0056b3) !important;
+  color: white !important;
+  padding: 8px 16px !important;
+  border-radius: 8px !important;
+  letter-spacing: 4px !important;
+  font-weight: bold !important;
+  font-size: 18px !important;
+  text-decoration: line-through !important;
+  text-decoration-color: #ff4444 !important;
+  text-decoration-thickness: 2px !important;
+  text-decoration-style: solid !important;
+  position: relative !important;
+  box-shadow: 0 2px 8px rgba(13, 110, 253, 0.3) !important;
+  border: 2px solid rgba(255, 255, 255, 0.2) !important;
+  user-select: none !important;
+  cursor: default !important;
+}
+
+.captcha-box:hover {
+  transform: scale(1.05) !important;
+  transition: transform 0.2s ease !important;
+}
